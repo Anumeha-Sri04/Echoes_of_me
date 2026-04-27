@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Echoes of Me</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Landing Page -->
+    <section id="landing">
+      <h1>Meet Your Echo</h1>
+      <p>Let's figure this out together.</p>
+      <form id="queryForm">
+        <input
+          id="userQuery"
+          type="text"
+          placeholder="Tell me what's up..."
+          required
+        />
+        <button
+          onclick="document.getElementById('stages').scrollIntoView({behavior: 'smooth'})"
+        >
+          Submit
+        </button>
+      </form>
+    </section>
+
+    <!-- Persona Stages -->
+    <section class="persona-section" id="stages">
+      <main>
+        <section id="stages">
+          <!-- Child (Past) Stage -->
+          <div id="past-stage" class="stage-block">
+            <img class="persona-img" data-stage="past" alt="Past Self" />
+            <h2>Past Self</h2>
+            <div id="persona-section">
+              Hey! I remember when everything felt possible. Let’s play a little
+              game!
+            </div>
+            <div id="game-placeholder balloon">
+              <div id="balloon"></div>
+            </div>
+            <div id="advice-past">
+              Sometimes, the best answers come from letting your imagination run
+              wild. What would you do if anything was possible?
+            </div>
+            <button id="next-to-adult">Next</button>
+          </div>
+          <!-- Adult (Present) Stage -->
+          <div id="present-stage" class="stage-block">
+            <img class="persona-img" data-stage="present" alt="Present Self" />
+            <h2>Present Self</h2>
+            <div id="advice-present">
+              It’s okay to feel conflicted. Try to focus on one small thing you
+              can do right now.
+            </div>
+            <div id="game-placeholder-maze">
+              <div id="game-area"></div>
+            </div>
+            <button id="next-to-old">Next</button>
+          </div>
+          <!-- Old (Future) Stage -->
+          <div id="future-stage" class="stage-block">
+            <img class="persona-img" data-stage="future" alt="Future Self" />
+            <h2>Future Self</h2>
+            <div id="advice-old">
+              Trust yourself. Every step you take shapes your story.
+            </div>
+            <button id="reflect-done">Finish</button>
+          </div>
+        </section>
+      </main>
+    </section>
+    <script src="script.js"></script>
+    <audio
+      id="music"
+      src="assets/images/light-instrumental-melody-313329.mp3"
+      loop
+      autoplay
+    ></audio>
+  </body>
+</html>

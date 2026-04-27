@@ -1,0 +1,245 @@
+/* General styles */
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  color: black;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: none !important;
+}
+
+/* Landing Section */
+#landing {
+  height: 100vh;
+  background-image: url(assets/images/bg.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+#landing h1 {
+  font-size: 2.5rem;
+    letter-spacing: 2px;
+    margin-bottom: 0.5rem;
+    /* color:  #FFD700; */
+    color: #1c1c1c;
+    text-shadow: 0 2px 16px #fff8, 0 1px 0 #fff;
+}
+
+#landing p {
+  font-size: 1.2rem;
+    color: white;
+    background-color: #5a4fcf;
+    margin-bottom: 1.5rem;
+}
+#queryForm {
+    display: flex;
+    gap: 0.5rem;
+    justify-content: center;
+}
+#queryForm input {
+    padding: 0.7rem 1rem;
+    border-radius: 8px;
+    border: 1px solid #bdbdfc;
+    font-size: 1rem;
+    width: 250px;
+    background: #fff;
+    box-shadow: 0 2px 8px #e0e7ff44;
+}
+#queryForm button {
+    padding: 0.7rem 1.5rem;
+    border-radius: 8px;
+    border: none;
+    background: #5a4fcf;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 2px 8px #bdbdfc44;
+    transition: background 0.2s;
+}
+#queryForm button:hover {
+    background: #3b2fa0;
+}
+
+
+/* Stages Section */
+#stages {
+  width: 100vw;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  transition: background 0.7s;
+  background-size: cover;
+  background-position: center;
+  padding-top: 2rem;
+}
+
+#stages, .persona-section {
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  min-height: 100vh;
+  transition: background-image 0.6s cubic-bezier(.4,2,.6,1);
+  background-color: transparent !important;
+}
+
+#stages > main, .persona-section > main {
+  width: 100vw;
+  min-height: 100vh;
+  background: transparent !important;
+}
+
+.stage-block {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 80vh;
+  width: 100vw;
+  position: relative;
+  background: rgba(255,255,255,0.2);
+  border-radius: 18px;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 16px #bdbdfc33;
+}
+
+.stage-block.active {
+  display: flex;
+}
+
+.persona-img {
+  width: 120px;
+  height: 120px;
+  margin-bottom: 1rem;
+  border-radius: 50%;
+  background: #fff8;
+  box-shadow: 0 2px 12px #bdbdfc33;
+  object-fit: contain;
+  border: 3px solid #5a4fcf33;
+}
+
+#balloon {
+  width: 60px;
+  height: 80px;
+  background: linear-gradient(120deg,#ffb347,#ffcc80);
+  border-radius: 30px 30px 30px 30px/40px 40px 40px 40px;
+  position: relative;
+  left: 0;
+  margin: 1rem auto;
+  cursor: pointer;
+  box-shadow: 0 2px 8px #ffb34755;
+  
+}
+
+#game-area {
+  display: grid;
+  grid-template-rows: repeat(6, 32px);
+  grid-template-columns: repeat(10, 32px);
+  gap: 2px;
+  width: 324px;
+  height: 196px;
+  background: #e0e7ff;
+  border-radius: 12px;
+  margin: 1rem auto;
+  position: relative;
+  box-shadow: 0 2px 8px #bdbdfc44;
+}
+.maze-cell {
+  width: 32px;
+  height: 32px;
+  background: #fff;
+  border-radius: 6px;
+  box-shadow: 0 1px 2px #bdbdfc22;
+  z-index: 1;
+}
+.maze-cell.wall {
+  background: #bdbdfc;
+}
+.maze-player {
+  width: 28px;
+  height: 28px;
+  background: #6b7280;
+  border-radius: 50%;
+  box-shadow: 0 2px 8px #6b728044;
+  z-index: 2;
+  grid-row: 1;
+  grid-column: 1;
+  margin: 2px;
+  transition: grid-row 0.15s, grid-column 0.15s;
+}
+.maze-goal {
+  width: 28px;
+  height: 28px;
+  background: #5a4fcf;
+  border-radius: 50%;
+  box-shadow: 0 2px 8px #5a4fcf44;
+  z-index: 2;
+  margin: 2px;
+  grid-row: 6;
+  grid-column: 10;
+}
+
+/* Persona Section */
+    .persona-section {
+      padding: 50px 20px;
+      background-color: #f5f5f5;
+    }
+
+    .persona {
+      background: white;
+      margin: 30px auto;
+      max-width: 800px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      padding: 20px;
+      display: flex;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .persona img {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 2px solid #ccc;
+    }
+
+    .persona-content {
+      flex: 1;
+    }
+
+    #game-placeholder-maze {
+      margin-top: 10px;
+      padding: 15px;
+      border: 2px dashed #bbb;
+      border-radius: 10px;
+      background-color: #fafafa;
+      color: #555;
+    }
+     
+    #game-placeholder-talk {
+      margin-top: 10px;
+      padding: 15px;
+      border: 2px dashed #bbb;
+      border-radius: 10px;
+      background-color: #fafafa;
+      color: #555;
+    }
+
+    .persona h2 {
+      margin-bottom: 10px;
+      color: #333;
+    }
